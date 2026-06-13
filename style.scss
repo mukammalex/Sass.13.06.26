@@ -1,9 +1,101 @@
-$mycolor: #777;
-$mysize: 40px;
+$mycolor1: #777;
+$mysize1: 40px;
 
-h1{
 
-    color: white;
-    background: $mycolor;
-    font-size: $mysize;
+
+*{
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+header{
+  
+   background: linear-gradient(311.76deg, #D4E7FE -15.24%, #FFFFFF 78.85%);
+
+
+   .uuu{
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 10%;
+
+    h1{
+
+        font-size: 70px;
+        line-height: 1.2;
+        margin-top: 5vh;
+    }
+    p{
+        font-size: 25px;
+        margin-top: 5vh;
+        color: $mycolor1;
+    }
+    .btn {
+        display: flex;
+        gap: 5vh;
+        margin-top: 5vh;
+       
+     
+    }
+    .t{
+        padding: 25px 50px;
+        font-size: 18px;
+        background: #217BF4;
+        border-style: none;
+        border-radius: 10px;
+        color: white;
+        cursor: pointer;
+    }
+    .t2{
+        background:#d4e7fe47 ;
+        color: #217BF4;
+        border: 1px solid #217BF4;
+        cursor: pointer;
+    }
+   
+
+    .r{
+        padding: 10px 40px;
+        background: #D4E7FE;
+        border-style: none;
+        color: #217BF4;
+        border-radius: 8px;
+    }
+
+   
+   }
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+     gap: 60vh;
+    padding: 20px;
+
+
+    div {
+
+       display: flex;
+       align-items: center;
+       gap: 8vh;
+
+      a{
+        color: $mycolor1;
+        cursor: pointer;
+     
+      }
+
+       input{
+
+        padding: 10px 1vh;
+        cursor: pointer;
+       }
+       
+    }
+
 }
