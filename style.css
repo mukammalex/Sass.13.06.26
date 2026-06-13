@@ -212,4 +212,64 @@ nav div input {
 }
 .com .cacas h3 {
   font-size: 30px;
+}
+
+.our {
+  margin-top: 10%;
+  text-align: center;
+}
+.our span {
+  font-size: 30px;
+  color: #217BF4;
+}
+.our h1 {
+  font-size: 60px;
+  margin-top: 5vh;
+}
+.our p {
+  font-size: 30px;
+  color: #777;
+}
+.our img {
+  margin-top: 5vh;
+}
+.our div {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 5vh;
+  margin-top: 5vh;
+}
+.our .qard {
+  box-shadow: 1px 1px 5px #777;
+  border-radius: 10px;
+  width: 40vh;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.our .qard div {
+  flex-direction: column;
+  text-align: center;
+}
+.our .qard h3 {
+  font-size: 30px;
+}
+.our .qard p {
+  margin-top: -5vh;
+}
+.our .qard .eee {
+  position: absolute;
+  top: 277vw;
+}
+.our .qard .eee2 {
+  position: absolute;
+  top: 275.5vw;
+}
+.our .qard .eee3 {
+  position: absolute;
+}
+.our .qard .eee4 {
+  position: absolute;
 }/*# sourceMappingURL=style.css.map */
