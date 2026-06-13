@@ -170,4 +170,46 @@ nav div input {
   font-size: 20px;
   color: white;
   background: #217BF4;
+}
+
+.com {
+  background: linear-gradient(0deg, rgba(241, 246, 253, 0) 1.63%, #F1F6FD 20.5%, #F1F6FD 58.57%, #FFFFFF 100%);
+  margin-top: 5%;
+  text-align: center;
+}
+.com span {
+  color: #217BF4;
+  font-size: 25px;
+}
+.com h1 {
+  font-size: 60px;
+}
+.com p {
+  color: #777;
+  font-size: 25px;
+  margin-top: 2vh;
+  line-height: 1.4;
+}
+.com .cacas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5vh;
+  margin-top: 10%;
+}
+.com .cacas .caca {
+  box-shadow: 1px 1px 5px #777;
+  width: 80vh;
+  height: 30vh;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: start;
+  gap: 5vh;
+}
+.com .cacas h3 {
+  font-size: 30px;
 }/*# sourceMappingURL=style.css.map */
