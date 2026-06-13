@@ -99,3 +99,54 @@ nav{
     }
 
 }
+
+.section02{
+
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10vh;
+    margin-top: 10%;
+
+    .img{
+      display: flex;
+      gap: 5vh;
+
+      div{
+        display: flex;
+        flex-direction: column;
+        gap: 5vh;
+
+      }
+      img{
+        border-radius: 15px;
+      }
+      .trtr{
+        position: absolute;
+        right: 68vh;
+        top: 150vh;
+        cursor: pointer;
+      }
+    }
+
+    span{
+
+        font-size: 20px;
+        color: #217BF4;
+    }
+    h1{
+        font-size: 50px;
+        margin-top: 3vh;
+    }
+    p{
+        color: $mycolor1;
+        font-size: 25px;
+        margin-top: 5vh;
+    }
+    ul{
+        margin-top: 5vh;
+        font-size: 30px;
+        color: #217BF4;
+        position: relative;
+        left: 5vh;
+    }
+}

@@ -70,4 +70,49 @@ nav div a {
 nav div input {
   padding: 10px 1vh;
   cursor: pointer;
+}
+
+.section02 {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10vh;
+  margin-top: 10%;
+}
+.section02 .img {
+  display: flex;
+  gap: 5vh;
+}
+.section02 .img div {
+  display: flex;
+  flex-direction: column;
+  gap: 5vh;
+}
+.section02 .img img {
+  border-radius: 15px;
+}
+.section02 .img .trtr {
+  position: absolute;
+  right: 68vh;
+  top: 150vh;
+  cursor: pointer;
+}
+.section02 span {
+  font-size: 20px;
+  color: #217BF4;
+}
+.section02 h1 {
+  font-size: 50px;
+  margin-top: 3vh;
+}
+.section02 p {
+  color: #777;
+  font-size: 25px;
+  margin-top: 5vh;
+}
+.section02 ul {
+  margin-top: 5vh;
+  font-size: 30px;
+  color: #217BF4;
+  position: relative;
+  left: 5vh;
 }/*# sourceMappingURL=style.css.map */
