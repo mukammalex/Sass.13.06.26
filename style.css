@@ -344,4 +344,49 @@ nav div input {
 .news div p {
   font-size: 20px;
   color: #777;
+}
+
+.foot {
+  background: #2B2B39;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  line-height: 1.5;
+  height: 100vh;
+}
+.foot h2 {
+  font-size: 35px;
+}
+.foot p {
+  font-size: 20px;
+  margin-top: 5vh;
+}
+.foot .tex {
+  align-items: center;
+}
+.foot input {
+  margin-top: 5vh;
+  padding: 22px 50px;
+  background: #2B2B39;
+  border-style: none;
+  border: 0.5px solid #777;
+  border-radius: 5px;
+}
+.foot button {
+  padding: 17px;
+  font-size: 18px;
+  border-radius: 6px;
+  border-style: none;
+}
+
+.rrrr {
+  background: #20202D;
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20vh;
+}
+.rrrr p {
+  font-size: 25px;
 }/*# sourceMappingURL=style.css.map */
