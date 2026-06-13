@@ -150,3 +150,72 @@ nav{
         left: 5vh;
     }
 }
+
+.cards{
+    margin-top: 10%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+ 
+
+    .card{
+
+       
+        padding: 70px 40px;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 1px 1px 5px #777;
+        border-radius: 10px;
+
+        div{
+            display: flex;
+            align-items: center;
+            gap: 3vh;   
+            
+     }
+     h4{
+
+        font-size: 20px;
+     }
+     span{
+        color: #217BF4;
+        font-size: 20px;
+     }
+     p{
+        color: $mycolor1;
+        font-size: 25px;
+        margin-top: 5vh;
+        margin-bottom: 5vh;
+     }
+}
+
+.carr{
+
+    span{
+        color: #217BF4;
+        font-size: 25px;
+        
+    }
+    h1{
+        font-size: 50px;
+        margin-top: 5vh;
+    }
+    p{
+        font-size: 25px;
+        color: $mycolor1;
+        margin-top: 5vh;
+        line-height: 1.3;
+    }
+    button{
+
+        border-style: none;
+        border-radius: 10px;
+        padding: 20px 60px;
+       font-size: 20px;
+       color: white;
+       background: #217BF4
+    
+    }
+}
+}
