@@ -337,4 +337,48 @@ nav{
         }
         
     }
+    
+}
+.get{
+
+    margin-top: 10%;
+    background: #E5F0FD;
+   padding: 20px;
+   height: 100vh;
+.ttt{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.left{
+    margin-top: 30vh;
+    padding: 30px;
+
+    p{
+        color: #777;
+    }
+}
+.hhh{
+    display: flex;
+    align-items: center;
+}
+    .tel{
+       position: absolute;
+       left: 90vh;
+       top: 311vw;
+        width: 50%;
+        height: 100vh;
+    }
+    span{
+        font-size: 25px;
+        color: #217BF4;
+    }
+    h1{
+        font-size: 60px;
+    }
+    p{
+        font-size: 30px;
+    }
 }

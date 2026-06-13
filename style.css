@@ -272,4 +272,44 @@ nav div input {
 }
 .our .qard .eee4 {
   position: absolute;
+}
+
+.get {
+  margin-top: 10%;
+  background: #E5F0FD;
+  padding: 20px;
+  height: 100vh;
+}
+.get .ttt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.get .left {
+  margin-top: 30vh;
+  padding: 30px;
+}
+.get .left p {
+  color: #777;
+}
+.get .hhh {
+  display: flex;
+  align-items: center;
+}
+.get .tel {
+  position: absolute;
+  left: 90vh;
+  top: 311vw;
+  width: 50%;
+  height: 100vh;
+}
+.get span {
+  font-size: 25px;
+  color: #217BF4;
+}
+.get h1 {
+  font-size: 60px;
+}
+.get p {
+  font-size: 30px;
 }/*# sourceMappingURL=style.css.map */
